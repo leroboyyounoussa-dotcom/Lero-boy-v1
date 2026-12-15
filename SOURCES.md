@@ -1,8 +1,18 @@
-Qiro Fishing 6.0
+QIRO RPG ASSET SOURCES
 
-Public asset references checked for the visual direction and licensing:
-- Kenney Fish Pack — CC0: https://kenney.nl/assets/fish-pack
-- Kenney Animal Pack — CC0: https://kenney.nl/assets/animal-pack
-- OpenGameArt 2D Pixelart corals — CC0: https://opengameart.org/content/2d-pixelart-corals
+Kenney UI Pack (RPG Expansion) — CC0
+https://kenney.nl/assets/ui-pack-rpg-expansion
 
-The shipped scene uses compact local vector assets so the game does not fetch art over the network during play.
+Kenney Fantasy UI Borders — CC0
+https://kenney.nl/assets/fantasy-ui-borders
+
+OpenGameArt RPG UI Elements CC0 — CC0
+https://opengameart.org/content/rpg-ui-elements-cc0
+
+OpenGameArt RPG UI Icons — CC0
+https://opengameart.org/content/rpg-ui-icons
+
+OpenGameArt RPG UI — CC0
+https://opengameart.org/content/rpg-ui-1
+
+Runtime note: the Qiro Canvas layer remains self-contained and does not require third-party downloads at runtime. Assets should be bundled only after their current license and attribution terms are verified.
